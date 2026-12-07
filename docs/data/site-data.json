@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:08:15.881Z",
+  "generatedAt": "2026-12-07T23:59:25.900Z",
   "launches": [
     {
       "id": "36706be0-2633-4b1f-a036-5da1e19c6872",
@@ -5762,6 +5762,51 @@
       "countdownState": "tbd"
     },
     {
+      "id": "a2234679-5efe-4a00-9aff-cf82dbac22b0",
+      "slug": "h3-24-htv-x2",
+      "name": "H3-24 | HTV-X2",
+      "status": {
+        "name": "TBD",
+        "abbrev": "",
+        "description": ""
+      },
+      "net": "2027-06-30T00:00:00.000Z",
+      "windowStart": "2027-06-30T00:00:00.000Z",
+      "windowEnd": "2027-06-30T00:00:00.000Z",
+      "isTimeExact": false,
+      "organization": {
+        "id": "98",
+        "name": "Mitsubishi Heavy Industries",
+        "abbrev": "MHI"
+      },
+      "launchCountry": {
+        "code": "JPN",
+        "name": "JPN"
+      },
+      "location": {
+        "id": "26",
+        "name": "Tanegashima Space Center, Japan",
+        "timeZone": ""
+      },
+      "pad": {
+        "id": "209",
+        "name": "Yoshinobu Launch Complex LP-2",
+        "latitude": 30.400938,
+        "longitude": 130.97564
+      },
+      "stream": {
+        "available": false,
+        "live": false,
+        "url": "",
+        "title": "",
+        "publisher": ""
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-24_liftoff__image_20251028184029.jpeg",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
+      "timeline": "upcoming",
+      "countdownState": "tbd"
+    },
+    {
       "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
       "slug": "hanbit-nano-innosat-0",
       "name": "HANBIT-Nano | InnoSat-0",
@@ -5802,7 +5847,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/hanbit-nano_spa_image_20251224011159.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -5847,7 +5892,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -5892,7 +5937,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -5937,7 +5982,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur_iv_lau_image_20240307170209.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -5982,7 +6027,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6027,7 +6072,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6117,7 +6162,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6162,7 +6207,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6207,7 +6252,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6252,7 +6297,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6297,7 +6342,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20230730102956.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6342,7 +6387,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6477,7 +6522,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_image_20240107162928.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6567,7 +6612,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_launch_sy_image_20260405204639.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6612,7 +6657,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6702,7 +6747,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -6972,7 +7017,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/sr-75_liftoff__image_20240503065630.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7017,52 +7062,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
-      "timeline": "upcoming",
-      "countdownState": "tbd"
-    },
-    {
-      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-      "slug": "h3-22-jsdf-sda-satellite",
-      "name": "H3-22 | JSDF SDA satellite",
-      "status": {
-        "name": "TBD",
-        "abbrev": "",
-        "description": ""
-      },
-      "net": "2027-06-30T00:00:00.000Z",
-      "windowStart": "2027-06-30T00:00:00.000Z",
-      "windowEnd": "2027-06-30T00:00:00.000Z",
-      "isTimeExact": false,
-      "organization": {
-        "id": "98",
-        "name": "Mitsubishi Heavy Industries",
-        "abbrev": "MHI"
-      },
-      "launchCountry": {
-        "code": "JPN",
-        "name": "JPN"
-      },
-      "location": {
-        "id": "26",
-        "name": "Tanegashima Space Center, Japan",
-        "timeZone": ""
-      },
-      "pad": {
-        "id": "209",
-        "name": "Yoshinobu Launch Complex LP-2",
-        "latitude": 30.400938,
-        "longitude": 130.97564
-      },
-      "stream": {
-        "available": false,
-        "live": false,
-        "url": "",
-        "title": "",
-        "publisher": ""
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7107,7 +7107,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7152,7 +7152,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7197,7 +7197,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7242,7 +7242,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_on_the_image_20250111100520.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7332,7 +7332,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7377,7 +7377,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7422,7 +7422,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7467,7 +7467,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20251102082912.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7512,7 +7512,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241221043403.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7557,7 +7557,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7602,7 +7602,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/stoke_space_nov_image_20251115203820.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7647,7 +7647,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eris_on_the_lau_image_20250227073032.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7692,7 +7692,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20190224012254.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7737,7 +7737,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7782,7 +7782,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20190224012254.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7827,7 +7827,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gslv2520mk2520iii_image_20190604000938.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7872,7 +7872,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -7917,7 +7917,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8052,7 +8052,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8097,7 +8097,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8142,7 +8142,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8187,7 +8187,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8232,7 +8232,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20220301072106.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8277,7 +8277,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_20240919072420.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8322,7 +8322,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8367,7 +8367,52 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1a_image_20230805184309.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
+      "timeline": "upcoming",
+      "countdownState": "tbd"
+    },
+    {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "slug": "h3-22-jsdf-sda-satellite",
+      "name": "H3-22 | JSDF SDA satellite",
+      "status": {
+        "name": "TBD",
+        "abbrev": "",
+        "description": ""
+      },
+      "net": "2027-03-31T00:00:00.000Z",
+      "windowStart": "2027-03-31T00:00:00.000Z",
+      "windowEnd": "2027-03-31T00:00:00.000Z",
+      "isTimeExact": false,
+      "organization": {
+        "id": "98",
+        "name": "Mitsubishi Heavy Industries",
+        "abbrev": "MHI"
+      },
+      "launchCountry": {
+        "code": "JPN",
+        "name": "JPN"
+      },
+      "location": {
+        "id": "26",
+        "name": "Tanegashima Space Center, Japan",
+        "timeZone": ""
+      },
+      "pad": {
+        "id": "209",
+        "name": "Yoshinobu Launch Complex LP-2",
+        "latitude": 30.400938,
+        "longitude": 130.97564
+      },
+      "stream": {
+        "available": false,
+        "live": false,
+        "url": "",
+        "title": "",
+        "publisher": ""
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8412,7 +8457,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8457,7 +8502,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8502,7 +8547,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8547,7 +8592,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8592,7 +8637,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8637,7 +8682,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_20240605174156.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8682,7 +8727,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/epsilon_image_20190207032600.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8727,7 +8772,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8772,7 +8817,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astra_rocket_4_image_20250918165934.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8817,7 +8862,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8862,7 +8907,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8907,7 +8952,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20210525170218.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8952,7 +8997,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -8997,7 +9042,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9042,7 +9087,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9087,7 +9132,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_image_20240216144656.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9132,14 +9177,14 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
-      "slug": "h3-30-igs-optical-diversification-1",
-      "name": "H3-30 | IGS Optical Diversification 1",
+      "slug": "h3-30-igs-optical-time-diversification-1",
+      "name": "H3-30 | IGS Optical Time Diversification 1",
       "status": {
         "name": "Go",
         "abbrev": "",
@@ -9177,7 +9222,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9222,7 +9267,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9312,7 +9357,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9357,7 +9402,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/themis_t1h_on_t_image_20250919095336.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9402,7 +9447,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9717,7 +9762,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9807,7 +9852,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -9853,51 +9898,6 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_image_20240107162928.jpeg",
       "lastSyncedAt": "2026-11-24T06:11:53.622Z",
-      "timeline": "upcoming",
-      "countdownState": "tbd"
-    },
-    {
-      "id": "a2234679-5efe-4a00-9aff-cf82dbac22b0",
-      "slug": "h3-24-htv-x2",
-      "name": "H3-24 | HTV-X2",
-      "status": {
-        "name": "TBD",
-        "abbrev": "",
-        "description": ""
-      },
-      "net": "2026-12-31T00:00:00.000Z",
-      "windowStart": "2026-12-31T00:00:00.000Z",
-      "windowEnd": "2026-12-31T00:00:00.000Z",
-      "isTimeExact": false,
-      "organization": {
-        "id": "98",
-        "name": "Mitsubishi Heavy Industries",
-        "abbrev": "MHI"
-      },
-      "launchCountry": {
-        "code": "JPN",
-        "name": "JPN"
-      },
-      "location": {
-        "id": "26",
-        "name": "Tanegashima Space Center, Japan",
-        "timeZone": ""
-      },
-      "pad": {
-        "id": "209",
-        "name": "Yoshinobu Launch Complex LP-2",
-        "latitude": 30.400938,
-        "longitude": 130.97564
-      },
-      "stream": {
-        "available": false,
-        "live": false,
-        "url": "",
-        "title": "",
-        "publisher": ""
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-24_liftoff__image_20251028184029.jpeg",
-      "lastSyncedAt": "2026-10-08T16:39:42.435Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -10077,7 +10077,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -10167,7 +10167,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -11247,7 +11247,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -11292,7 +11292,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -11338,51 +11338,6 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "lastSyncedAt": "2026-10-23T02:29:58.721Z",
-      "timeline": "upcoming",
-      "countdownState": "tbd"
-    },
-    {
-      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-      "slug": "electron-blacksky-gen-3-6",
-      "name": "Electron | BlackSky Gen-3 6",
-      "status": {
-        "name": "TBD",
-        "abbrev": "",
-        "description": ""
-      },
-      "net": "2026-12-31T00:00:00.000Z",
-      "windowStart": "2026-12-31T00:00:00.000Z",
-      "windowEnd": "2026-12-31T00:00:00.000Z",
-      "isTimeExact": false,
-      "organization": {
-        "id": "147",
-        "name": "Rocket Lab",
-        "abbrev": "RL"
-      },
-      "launchCountry": {
-        "code": "NZL",
-        "name": "NZL"
-      },
-      "location": {
-        "id": "10",
-        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "timeZone": ""
-      },
-      "pad": {
-        "id": "210",
-        "name": "Unknown Pad",
-        "latitude": -39.260881,
-        "longitude": 177.865826
-      },
-      "stream": {
-        "available": false,
-        "live": false,
-        "url": "",
-        "title": "",
-        "publisher": ""
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -11562,7 +11517,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -11697,7 +11652,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -11877,7 +11832,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -11967,7 +11922,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -12012,7 +11967,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -12102,7 +12057,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -12192,7 +12147,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -13227,7 +13182,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -13542,7 +13497,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -13677,7 +13632,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/south2520korea_image_20231204145331.png",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -13812,7 +13767,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_20251224005749.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -13902,52 +13857,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/sslv_image_20220912001724.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
-      "timeline": "upcoming",
-      "countdownState": "tbd"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "slug": "falcon-9-block-5-starlink-group-15-21",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "status": {
-        "name": "TBD",
-        "abbrev": "",
-        "description": ""
-      },
-      "net": "2026-12-31T00:00:00.000Z",
-      "windowStart": "2026-12-31T00:00:00.000Z",
-      "windowEnd": "2026-12-31T00:00:00.000Z",
-      "isTimeExact": false,
-      "organization": {
-        "id": "121",
-        "name": "SpaceX",
-        "abbrev": "SpX"
-      },
-      "launchCountry": {
-        "code": "USA",
-        "name": "USA"
-      },
-      "location": {
-        "id": "11",
-        "name": "Vandenberg SFB, CA, USA",
-        "timeZone": ""
-      },
-      "pad": {
-        "id": "16",
-        "name": "Space Launch Complex 4E",
-        "latitude": 34.632,
-        "longitude": -120.611
-      },
-      "stream": {
-        "available": true,
-        "live": false,
-        "url": "https://x.com/i/broadcasts/1aJbdEgvmWaKX",
-        "title": "Starlink Mission",
-        "publisher": ""
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -13992,7 +13902,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14037,7 +13947,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vikram-i_on_lau_image_20260717052522.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14082,7 +13992,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14127,7 +14037,52 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
+      "timeline": "upcoming",
+      "countdownState": "tbd"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "slug": "falcon-9-block-5-starlink-group-15-21",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "status": {
+        "name": "Go",
+        "abbrev": "",
+        "description": ""
+      },
+      "net": "2026-12-18T21:14:00.000Z",
+      "windowStart": "2026-12-18T21:14:00.000Z",
+      "windowEnd": "2026-12-19T01:14:00.000Z",
+      "isTimeExact": false,
+      "organization": {
+        "id": "121",
+        "name": "SpaceX",
+        "abbrev": "SpX"
+      },
+      "launchCountry": {
+        "code": "USA",
+        "name": "USA"
+      },
+      "location": {
+        "id": "11",
+        "name": "Vandenberg SFB, CA, USA",
+        "timeZone": ""
+      },
+      "pad": {
+        "id": "16",
+        "name": "Space Launch Complex 4E",
+        "latitude": 34.632,
+        "longitude": -120.611
+      },
+      "stream": {
+        "available": true,
+        "live": false,
+        "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+        "title": "Starlink Mission",
+        "publisher": ""
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14172,22 +14127,22 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
     {
-      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "slug": "falcon-9-block-5-ussf-xxx-th-4",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "slug": "falcon-9-block-5-ussf-xxx-r-8",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
       "status": {
         "name": "TBD",
         "abbrev": "",
         "description": ""
       },
-      "net": "2026-12-13T00:20:00.000Z",
-      "windowStart": "2026-12-13T00:20:00.000Z",
-      "windowEnd": "2026-12-13T04:20:00.000Z",
+      "net": "2026-12-16T02:35:00.000Z",
+      "windowStart": "2026-12-16T02:35:00.000Z",
+      "windowEnd": "2026-12-16T06:35:00.000Z",
       "isTimeExact": false,
       "organization": {
         "id": "121",
@@ -14217,7 +14172,142 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
+      "timeline": "upcoming",
+      "countdownState": "tbd"
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "slug": "long-march-12-satnet-leo-group-tbd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "status": {
+        "name": "Go",
+        "abbrev": "",
+        "description": ""
+      },
+      "net": "2026-12-14T07:25:00.000Z",
+      "windowStart": "2026-12-14T07:18:00.000Z",
+      "windowEnd": "2026-12-14T07:48:00.000Z",
+      "isTimeExact": false,
+      "organization": {
+        "id": "88",
+        "name": "China Aerospace Science and Technology Corporation",
+        "abbrev": "CASC"
+      },
+      "launchCountry": {
+        "code": "CHN",
+        "name": "CHN"
+      },
+      "location": {
+        "id": "8",
+        "name": "Wenchang Space Launch Site, People's Republic of China",
+        "timeZone": ""
+      },
+      "pad": {
+        "id": "219",
+        "name": "Commercial LC-2",
+        "latitude": 19.59755,
+        "longitude": 110.936481
+      },
+      "stream": {
+        "available": false,
+        "live": false,
+        "url": "",
+        "title": "",
+        "publisher": ""
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
+      "timeline": "upcoming",
+      "countdownState": "tbd"
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "slug": "falcon-9-block-5-ussf-321",
+      "name": "Falcon 9 Block 5 | USSF-321",
+      "status": {
+        "name": "Go",
+        "abbrev": "",
+        "description": ""
+      },
+      "net": "2026-12-13T00:20:00.000Z",
+      "windowStart": "2026-12-13T00:20:00.000Z",
+      "windowEnd": "2026-12-13T04:20:00.000Z",
+      "isTimeExact": false,
+      "organization": {
+        "id": "121",
+        "name": "SpaceX",
+        "abbrev": "SpX"
+      },
+      "launchCountry": {
+        "code": "USA",
+        "name": "USA"
+      },
+      "location": {
+        "id": "11",
+        "name": "Vandenberg SFB, CA, USA",
+        "timeZone": ""
+      },
+      "pad": {
+        "id": "16",
+        "name": "Space Launch Complex 4E",
+        "latitude": 34.632,
+        "longitude": -120.611
+      },
+      "stream": {
+        "available": true,
+        "live": false,
+        "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
+        "title": "USSF-321 Mission",
+        "publisher": ""
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
+      "timeline": "upcoming",
+      "countdownState": "tbd"
+    },
+    {
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "slug": "electron-blacksky-gen-3-6",
+      "name": "Electron | BlackSky Gen-3 6",
+      "status": {
+        "name": "TBD",
+        "abbrev": "",
+        "description": ""
+      },
+      "net": "2026-12-11T06:00:00.000Z",
+      "windowStart": "2026-12-11T06:00:00.000Z",
+      "windowEnd": "2026-12-11T14:30:00.000Z",
+      "isTimeExact": false,
+      "organization": {
+        "id": "147",
+        "name": "Rocket Lab",
+        "abbrev": "RL"
+      },
+      "launchCountry": {
+        "code": "NZL",
+        "name": "NZL"
+      },
+      "location": {
+        "id": "10",
+        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "timeZone": ""
+      },
+      "pad": {
+        "id": "210",
+        "name": "Unknown Pad",
+        "latitude": -39.260881,
+        "longitude": 177.865826
+      },
+      "stream": {
+        "available": false,
+        "live": false,
+        "url": "",
+        "title": "",
+        "publisher": ""
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14262,7 +14352,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14307,52 +14397,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
-      "timeline": "upcoming",
-      "countdownState": "tbd"
-    },
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "slug": "long-march-12-satnet-leo-group-tbd",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "status": {
-        "name": "TBD",
-        "abbrev": "",
-        "description": ""
-      },
-      "net": "2026-12-10T07:00:00.000Z",
-      "windowStart": "2026-12-10T07:00:00.000Z",
-      "windowEnd": "2026-12-10T10:00:00.000Z",
-      "isTimeExact": false,
-      "organization": {
-        "id": "88",
-        "name": "China Aerospace Science and Technology Corporation",
-        "abbrev": "CASC"
-      },
-      "launchCountry": {
-        "code": "CHN",
-        "name": "CHN"
-      },
-      "location": {
-        "id": "8",
-        "name": "Wenchang Space Launch Site, People's Republic of China",
-        "timeZone": ""
-      },
-      "pad": {
-        "id": "219",
-        "name": "Commercial LC-2",
-        "latitude": 19.59755,
-        "longitude": 110.936481
-      },
-      "stream": {
-        "available": false,
-        "live": false,
-        "url": "",
-        "title": "",
-        "publisher": ""
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14397,7 +14442,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
       "timeline": "upcoming",
       "countdownState": "tbd"
     },
@@ -14406,7 +14451,7 @@
       "slug": "falcon-9-block-5-oneweb-21",
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "status": {
-        "name": "Go",
+        "name": "Success",
         "abbrev": "",
         "description": ""
       },
@@ -14442,9 +14487,9 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-      "lastSyncedAt": "2026-12-07T10:03:59.992Z",
-      "timeline": "upcoming",
-      "countdownState": "tbd"
+      "lastSyncedAt": "2026-12-07T23:54:59.325Z",
+      "timeline": "past",
+      "countdownState": "past"
     },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -136077,7 +136122,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-12-07T10:08:15.022Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136122,7 +136167,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520eca_image_20190224012333.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136167,7 +136212,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton_image_20231231095535.jpg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136212,7 +136257,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136257,7 +136302,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kosmos-3m_durin_image_20251101171325.jpg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136302,7 +136347,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520eca_image_20190224012333.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136347,7 +136392,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta2520ii_image_20190222030414.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136392,7 +136437,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25203_image_20200102181012.jpg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136437,7 +136482,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_shuttle_image_20230422074810.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136482,7 +136527,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4c_image_20230801172338.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136527,7 +136572,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rokot25202f2520briz-km_image_20190224012237.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136572,7 +136617,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136617,7 +136662,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz2520u_image_20190222031023.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136662,7 +136707,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136707,7 +136752,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20230730102956.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136752,7 +136797,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_image_20190717035842.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136797,7 +136842,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/chang2527e_2_l_image_20250906202038.bmp",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136842,7 +136887,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520eca_image_20190224012333.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136887,7 +136932,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pegasus_xl_moun_image_20240307124328.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136932,7 +136977,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_421_image_20210519053741.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -136977,7 +137022,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_image_20190717035537.jpg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137022,7 +137067,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kosmos-3m_durin_image_20251101171325.jpg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137067,7 +137112,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137112,7 +137157,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7925-9_image_20240312090356.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137157,7 +137202,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m2520briz-m_image_20190224012317.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137202,7 +137247,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas2520v2520411_image_20190224012306.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137247,7 +137292,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_shuttle_image_20230422074810.jpeg",
-      "lastSyncedAt": "2026-11-08T02:39:14.383Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137292,7 +137337,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520es_image_20190222031145.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137337,7 +137382,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h-iia_2024_lift_image_20240411181830.png",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137382,7 +137427,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m2520briz-m_image_20190224012317.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137427,7 +137472,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_shuttle_image_20230422074810.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137472,7 +137517,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz2520u_image_20190222031023.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137517,7 +137562,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m2520briz-m_image_20190224012317.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137562,7 +137607,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20230730102956.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137607,7 +137652,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137652,7 +137697,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m_image_20191211081456.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137697,7 +137742,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz2520u_image_20190222031023.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137742,7 +137787,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_5_gs_image_20240307183745.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137787,7 +137832,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7925-9_image_20240312090356.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137832,7 +137877,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_image_20190717035842.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137877,7 +137922,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_image_20201212013334.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137922,7 +137967,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7420-1_image_20240312090635.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -137967,7 +138012,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m2520briz-m_image_20190224012317.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138012,7 +138057,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m2520briz-m_image_20190224012317.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138057,7 +138102,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520eca_image_20190224012333.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138102,7 +138147,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4c_image_20230801172338.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138147,7 +138192,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_iv_heavy__image_20240313102452.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138192,7 +138237,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kosmos-3m_durin_image_20251101171325.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138237,7 +138282,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton_image_20231231095535.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138282,7 +138327,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25203a_image_20190222031143.png",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138327,7 +138372,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_shuttle_image_20230422074810.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138372,7 +138417,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/molniya_m_image_20251102061752.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138417,7 +138462,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_image_20190717035842.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138462,7 +138507,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7925-9_image_20240312090356.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138507,7 +138552,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_421_image_20210519053741.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138552,7 +138597,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_image_20190717035537.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138597,7 +138642,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_5_gs_image_20240307183745.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138642,7 +138687,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7925h-_image_20240922115412.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138687,7 +138732,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138732,7 +138777,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta2520ii_image_20190222030358.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138777,7 +138822,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz-u_image_20191229074852.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138822,7 +138867,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h-ii_2022_lifto_image_20240411175401.png",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138867,7 +138912,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kosmos-3m_durin_image_20251101171325.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138912,7 +138957,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m2520briz-m_image_20190224012317.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -138957,7 +139002,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gslv_image_20190604000621.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139002,7 +139047,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520eca_image_20190224012333.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139047,7 +139092,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_shuttle_image_20230422074810.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139092,7 +139137,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta2520ii_image_20190222030440.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139137,7 +139182,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz2520u_image_20190222031023.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139182,7 +139227,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m_image_20191211081456.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139227,7 +139272,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25203_image_20200102181012.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139272,7 +139317,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kosmos-3m_durin_image_20251101171325.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139317,7 +139362,7 @@
         "publisher": ""
       },
       "image": "",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139362,7 +139407,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/dnepr-1_liftoff_image_20240411092543.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139407,7 +139452,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_image_20201212013334.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139452,7 +139497,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/dnepr-1_liftoff_image_20240411092543.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139497,7 +139542,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shavit-2_liftof_image_20240918164729.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139542,7 +139587,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_shuttle_image_20230422074810.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139587,7 +139632,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7420-1_image_20240312090635.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139632,7 +139677,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz-u_image_20191229074852.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139677,7 +139722,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25203a_image_20190222031143.png",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139722,7 +139767,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_image_20190717035842.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139767,7 +139812,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25202d_image_20190222031211.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139812,7 +139857,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march_image_20230907120240.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139857,7 +139902,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz2520u_image_20190222031023.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139902,7 +139947,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520eca_image_20190224012333.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139947,7 +139992,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pegasus_xl_moun_image_20240307124328.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -139992,7 +140037,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur2520i_image_20190224012247.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140037,7 +140082,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20230730102956.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140082,7 +140127,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/dnepr-1_liftoff_image_20240411092543.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140127,7 +140172,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25203a_image_20190222031143.png",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140172,7 +140217,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140217,7 +140262,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton-m2520briz-m_image_20190224012317.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140262,7 +140307,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_image_20190717035537.jpg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140307,7 +140352,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_image_20190222030438.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140352,7 +140397,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane252052520eca_image_20190224012333.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140397,7 +140442,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_image_20201212013334.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140442,7 +140487,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h-iia_2024_lift_image_20240411181830.png",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140487,7 +140532,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta2520ii_image_20190222030348.jpeg",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -140532,7 +140577,7 @@
         "publisher": ""
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25203a_image_20190222031143.png",
-      "lastSyncedAt": "2026-11-08T09:45:57.329Z",
+      "lastSyncedAt": "2026-12-07T23:59:24.922Z",
       "timeline": "past",
       "countdownState": "past"
     },
@@ -361695,13 +361740,13 @@
       }
     ],
     "totals": {
-      "launches": 8018,
+      "launches": 8019,
       "upcoming": 321,
-      "past": 7697
+      "past": 7698
     }
   },
   "sync": {
-    "upcomingLastCompletedAt": "2026-12-07T10:04:00.347Z",
+    "upcomingLastCompletedAt": "2026-12-07T23:54:59.783Z",
     "backfillLastCompletedAt": "2026-11-25T20:26:16.001Z"
   }
 }
